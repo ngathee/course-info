@@ -12,10 +12,28 @@ such as:
 ## Concepts
 ### Calling External API using CLI Tool
 Here, Course Info CLI calls PluralSight course API
-HTTP Call - HttpClient
-Response object - Java Record
-JSON → Object - Jackson Library 
-Testing - JUnit (Unit testing)
+- HTTP Call - HttpClient
+- Response object - Java Record
+- JSON → Object - Jackson Library 
+- Testing - JUnit (Unit testing)
+
+### Storing data in database 
+Concepts: Refactoring and Modularization 
+
+Parent POM (Common configurations) → Sub-module POMs 
+
+Repository abstraction leads to:
+- Clean code
+- Tech swapping (Using Repository pattern) 
+- Improved testability 
+- JDBC relational database interaction
+
+Other skills learned is in memory database H2 Database, JUnit
+testing and mocking. 
+
+
+
+
 
 
 

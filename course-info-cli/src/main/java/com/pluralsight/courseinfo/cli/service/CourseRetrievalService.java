@@ -11,7 +11,7 @@ import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 import java.util.List;
 
-public class CourseRetrieverService {
+public class CourseRetrievalService {
     private static final String PS_URI = "https://app.pluralsight.com/profile/data/author/%s/all-content";
     private  static  final HttpClient CLIENT = HttpClient
             .newBuilder()

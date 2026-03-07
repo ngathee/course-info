@@ -31,6 +31,17 @@ Repository abstraction leads to:
 Other skills learned is in memory database H2 Database, JUnit
 testing and mocking. 
 
+### REST API
+Implement GET request for all courses and POST request for adding 
+notes to a course  ID.
+Gained skills on:
+- JAX-RS API
+- JAX-RS Implementation(Jersey)
+- Annotation driven development 
+
+
+
+
 
 
 

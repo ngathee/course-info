@@ -39,6 +39,18 @@ Gained skills on:
 - JAX-RS Implementation(Jersey)
 - Annotation driven development 
 
+### Moving to Production 
+Make the application ready for production by refactoring POMs, unifying logging and 
+packaging the application into a single runnable JAR file using a 
+maven-shade-plugin.
+
+Skills learned:
+- Unified logging (Using a bridge library → jul-to-slf4j)
+- Externalizing application configuration 
+- Maven dependency management 
+- Packaging the application by creating a runnable JAR file
+
+
 
 
 
